@@ -12,10 +12,9 @@
   --on-ink: #fff;
   color-scheme: light;
   /* Palette « Profonde » : couleurs franches mais foncées, texte blanc lisible partout (4,5:1 et plus) */
-  --green: #0d7a57;   /* émeraude : Routine */
-  --collection: #b8283a; /* rouge : Ma Collection */
+  --green: #0d7a57;   /* émeraude : Ma Collection */
+  --routine: #b8283a; /* rouge : Routine */
   --blue: #2a4fa0;    /* bleu nuit : Carnet de voyage */
-  --routine: var(--green);
   --red: #a8284a;     /* framboise : Qui suis-je ? */
   --focus: #1f5fd1;   /* contour du clavier, distinct du bleu nuit pour rester visible */
   /* Parcours : une seule teinte dorée, celle de l'étagère des applis (plus foncée en clair pour rester lisible) */
@@ -182,7 +181,7 @@ h1 em { font-style: italic; }
   margin-left: 10px;
   padding: 22px 26px;
   border-radius: 10px 10px 4px 4px;
-  background: var(--collection);
+  background: var(--green);
   color: #fff;
   flex-direction: column;
   align-items: stretch;
@@ -191,8 +190,8 @@ h1 em { font-style: italic; }
 .collection .book-head { display: flex; flex-direction: row; align-items: center; gap: 14px; flex-wrap: wrap; }
 .collection .book-head > div { flex: 1; min-width: 160px; display: flex; flex-direction: column; }
 .collection h2 { font-family: 'DM Serif Display', Georgia, serif; font-size: 34px; font-weight: 400; line-height: 1.1; }
-.collection .book-sub { font-size: 14px; color: #fbe3e5; }
-.collection p { font-size: 15px; line-height: 1.6; color: #fff1f2; }
+.collection .book-sub { font-size: 14px; color: #dff4ec; }
+.collection p { font-size: 15px; line-height: 1.6; color: #f0faf6; }
 .collection .actions { display: flex; flex-direction: row; gap: 8px; flex-wrap: wrap; }
 .btn {
   display: inline-flex;
@@ -213,14 +212,14 @@ h1 em { font-style: italic; }
 .voyages .book-sub { color: #dbe6fb; }
 .voyages .badge { background: rgba(255, 255, 255, 0.2); }
 .routine { margin-left: 22px; background: var(--routine); color: #fff; }
-.routine .book-sub { color: #dff4ec; }
-/* Carte Routine : même gabarit que Ma Collection, en vert */
+.routine .book-sub { color: #fbe3e5; }
+/* Carte Routine : même gabarit que Ma Collection, en rouge */
 .routine.app-card { padding: 22px 26px; flex-direction: column; align-items: stretch; gap: 14px; }
 .app-card .book-head { display: flex; flex-direction: row; align-items: center; gap: 14px; flex-wrap: wrap; }
 .app-card .book-head > div { flex: 1; min-width: 160px; display: flex; flex-direction: column; }
 .app-card h2 { font-family: 'DM Serif Display', Georgia, serif; font-size: 34px; font-weight: 400; line-height: 1.1; }
 .routine.app-card .book-sub { font-size: 14px; }
-.routine.app-card p { font-size: 15px; line-height: 1.6; color: #f0faf6; }
+.routine.app-card p { font-size: 15px; line-height: 1.6; color: #fff1f2; }
 .app-card .actions { display: flex; flex-direction: row; gap: 8px; flex-wrap: wrap; }
 .app-card .actions .btn { flex: 1 1 auto; justify-content: center; padding: 0 14px; }
 /* Option D : lien vers la page de l'appli sous la description, puis une ligne d'actions.
@@ -235,7 +234,7 @@ h1 em { font-style: italic; }
 .app-card .actions:has(> :nth-child(3)) .btn { padding: 0 10px; white-space: nowrap; }
 .detail-link { align-self: flex-start; font-size: 14px; font-weight: 600; color: inherit; text-decoration: underline; text-underline-offset: 4px; }
 .detail-link:hover { text-decoration-thickness: 2px; }
-.routine.app-card .btn.white { background: #fff; color: #0a5c41; }
+.routine.app-card .btn.white { background: #fff; color: #8f1d2c; }
 .routine.app-card .btn.dark { background: rgba(0, 0, 0, 0.22); color: #fff; }
 .shelf { height: 14px; margin-top: 4px; border-radius: 4px; background: var(--shelf); }
 
@@ -258,10 +257,10 @@ h1 em { font-style: italic; }
 
 /* ----- Accueil épuré : cartes à contour coloré sur fond à peine teinté ----- */
 /* Couleur de chaque appli, plus claire en mode sombre pour rester lisible sur fond foncé */
-:root { --c-col: #b8283a; --c-rou: #0d7a57; --c-trip: #2a4fa0; --tint: 6%; --on-c: #fff; }
-:root[data-theme="dark"] { --c-col: #ef4b4b; --c-rou: #4fc99b; --c-trip: #86a1ff; --tint: 9%; --on-c: #0f0e13; }
+:root { --c-col: #0d7a57; --c-rou: #b8283a; --c-trip: #2a4fa0; --tint: 6%; --on-c: #fff; }
+:root[data-theme="dark"] { --c-col: #4fc99b; --c-rou: #ef4b4b; --c-trip: #86a1ff; --tint: 9%; --on-c: #0f0e13; }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) { --c-col: #ef4b4b; --c-rou: #4fc99b; --c-trip: #86a1ff; --tint: 9%; --on-c: #0f0e13; }
+  :root:not([data-theme="light"]) { --c-col: #4fc99b; --c-rou: #ef4b4b; --c-trip: #86a1ff; --tint: 9%; --on-c: #0f0e13; }
 }
 .pile { gap: 6px; }
 .pile .book {
@@ -341,9 +340,9 @@ h1 em { font-style: italic; }
 .btn.plain { padding: 0 10px; font-weight: 600; }
 .btn svg { margin-right: 8px; flex-shrink: 0; }
 
-/* Page Routine : même gabarit, en vert comme sa carte sur l'accueil */
+/* Page Routine : même gabarit, en rouge comme sa carte sur l'accueil */
 .routine-hero { background: var(--routine); color: #fff; }
-.routine-hero .detail-tagline { color: #f0faf6; }
+.routine-hero .detail-tagline { color: #fff1f2; }
 .btn.light { background: #fff; color: #0a5c41; }
 .routine-story .story-block { border-left-color: var(--routine); }
 .routine-story .story-block + .story-block { border-left-color: var(--blue); }
@@ -845,7 +844,7 @@ h1.long > span, .side h2 > span { color: var(--muted); }
 .app-page .story-text { font-family: 'DM Sans', -apple-system, sans-serif; font-size: 17px; line-height: 1.7; color: var(--text); }
 @media (max-width: 600px) { .app-page .story-text { font-size: 16px; } }
 
-/* En-tête des pages d'appli : un voile de la couleur de l'appli, assorti à la tranche (rouge pour Ma Collection, vert pour Routine) */
+/* En-tête des pages d'appli : un voile de la couleur de l'appli, assorti à la tranche (vert pour Ma Collection, rouge pour Routine) */
 .app-page .detail-hero, .app-page .routine-hero { background: color-mix(in srgb, var(--c) 6%, var(--bg)); }
 :root[data-theme="dark"] .app-page .detail-hero, :root[data-theme="dark"] .app-page .routine-hero { background: color-mix(in srgb, var(--c) 7%, #161616); }
 @media (prefers-color-scheme: dark) {
