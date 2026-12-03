@@ -151,7 +151,7 @@
   SCREENS.tripbook = TRIP_SHOTS.map((k, i) => `<img class="screen shot${i ? ' off-r' : ''}" data-k="s${i + 1}" src="/img/tripbook-${k}-${lang}.jpg" alt="" loading="lazy">`).join('');
 
   // Tech Events SG : captures de l'appli (img/events-*, à refaire quand son design change)
-  const EVENT_SHOTS = ['agenda', 'fiche'];
+  const EVENT_SHOTS = ['agenda', 'fiche', 'suivis'];
   SCREENS.events = EVENT_SHOTS.map((k, i) => `<img class="screen shot${i ? ' off-r' : ''}" data-k="s${i + 1}" src="/img/events-${k}-${lang}.jpg" alt="" loading="lazy">`).join('');
 
   // ----- Petit moteur : un doigt qui se déplace et touche, des étapes qu'on peut interrompre -----
@@ -306,14 +306,22 @@
     TRIP_SHOTS.forEach((k, i) => { const s = a.$(`s${i + 1}`); s.classList.remove('off-l'); s.classList.toggle('off-r', i > 0); });
   }, a => { a.$('s1').classList.add('off-l'); a.$('s2').classList.remove('off-r'); });
 
-  // Tech Events SG : on touche un événement de l'agenda, sa fiche s'ouvre
+  // Tech Events SG : on touche un événement de l'agenda, sa fiche s'ouvre, puis on retrouve ses choix
   const events = root => makePlayer(root, async a => {
-    await a.wait(2200);
-    await a.tapAt(a.$('s1'), 0.4, 0.4);
-    a.$('s1').classList.add('off-l'); a.$('s2').classList.remove('off-r'); a.away();
-    await a.wait(3600);
+    const go = async (from, to, x, y) => {
+      await a.tapAt(a.$(`s${from}`), x, y);
+      a.$(`s${from}`).classList.add('off-l'); a.$(`s${to}`).classList.remove('off-r'); a.away();
+    };
+    a.mark(1);
+    await a.wait(2400);
+    await go(1, 2, 0.4, 0.4);
+    a.mark(2);
+    await a.wait(3200);
+    await go(2, 3, 0.91, 0.05);
+    a.mark(3);
+    await a.wait(3400);
   }, a => {
-    a.$('s1').classList.remove('off-l'); a.$('s2').classList.add('off-r');
+    EVENT_SHOTS.forEach((k, i) => { const s = a.$(`s${i + 1}`); s.classList.remove('off-l'); s.classList.toggle('off-r', i > 0); });
   }, () => {});
 
   // ----- Ma Collection sur ordinateur : la même bibliothèque, qui se met à jour quand le téléphone ajoute et note un livre -----

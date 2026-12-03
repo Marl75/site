@@ -868,3 +868,4 @@ h1.long > span, .side h2 > span { color: var(--muted); }
 .events.app-card .book-sub { font-size: 14px; }
 .events.app-card p { font-size: 15px; line-height: 1.6; }
 .events .book-head img { width: 40px; height: 40px; border-radius: 9px; }
+.app-page .app-icon { border-radius: 16px; display: block; }

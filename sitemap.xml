@@ -51,6 +51,16 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://marlenemenoire.com/fr/routine.html"/>
   </url>
   <url>
+    <loc>https://marlenemenoire.com/tech-events.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marlenemenoire.com/tech-events.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://marlenemenoire.com/fr/tech-events.html"/>
+  </url>
+  <url>
+    <loc>https://marlenemenoire.com/fr/tech-events.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marlenemenoire.com/tech-events.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://marlenemenoire.com/fr/tech-events.html"/>
+  </url>
+  <url>
     <loc>https://marlenemenoire.com/trip-book.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://marlenemenoire.com/trip-book.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://marlenemenoire.com/fr/trip-book.html"/>

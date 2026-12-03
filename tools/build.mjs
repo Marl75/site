@@ -51,6 +51,14 @@ const META = {
       ogTitle: 'Travel Book · the travel app', ogDesc: 'The whole trip in one place, to plan and follow with the people coming along.' },
     image: lang => `${SITE}/img/tripbook-sejour-${lang}.jpg`,
   },
+  'tech-events': {
+    type: 'article',
+    fr: { desc: 'L’histoire de Tech Events SG : une appli pour voir dans un seul agenda les événements tech de Singapour, éparpillés entre Meetup, Luma et Eventbrite.',
+      ogTitle: 'Tech Events SG · l’histoire de l’appli', ogDesc: 'Les événements tech de Singapour, enfin réunis dans un seul agenda. Aucun compte à créer.' },
+    en: { desc: 'The story of Tech Events SG: an app to see Singapore’s tech events, scattered across Meetup, Luma and Eventbrite, in one calendar.',
+      ogTitle: 'Tech Events SG · the story of the app', ogDesc: 'Singapore’s tech events, finally in one calendar. No account needed.' },
+    image: lang => `${SITE}/img/events-agenda-${lang}.jpg`,
+  },
   about: {
     type: 'profile',
     fr: { desc: 'Le parcours de Marlène Ménoire, ingénieure transport (ENTPE) devenue product leader chez Mytraffic et Stonal. Huit ans de produits data pour la ville.',
