@@ -7,6 +7,7 @@ A small personal site: who I am as a product leader (home page and `about.html`,
 - **[My Collection](https://marl75.github.io/mes-livres/)**: books, films, shows and games in one place, with personalised recommendations by Claude
 - **[Routine](https://marl75.github.io/fitness-coach/)**: log workouts in one tap and see whether you keep it up (page `routine.html`)
 - **[Travel Book](https://marl75.github.io/trip-book/)**: plan a trip together, flights, hotels, transfers and places (page `trip-book.html`; its phone shows real screenshots, `img/tripbook-*`, to retake when the app's design changes)
+- **[Tech Events SG](https://marl75.github.io/tech-events-SG/)**: tech and networking events in Singapore, updated weekly, no account (home card only; its phone shows real screenshots, `img/events-*`; clicks counted as `events-clic-ouvrir`)
 
 ## Stack
 

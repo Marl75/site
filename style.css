@@ -858,3 +858,13 @@ h1.long > span, .side h2 > span { color: var(--muted); }
 .scr img.shot { width: 100%; height: 100%; padding: 0; object-fit: cover; object-position: top; background: #fff; }
 .photo-credits { margin-top: 24px; font-size: 13px; line-height: 1.6; color: var(--muted); }
 .photo-credits a { color: inherit; }
+
+/* Tech Events SG */
+:root { --c-ev: #8a5a12; }
+:root[data-theme="dark"] { --c-ev: #e0b04f; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --c-ev: #e0b04f; } }
+.pile .events { --c: var(--c-ev); margin-left: 0; margin-right: 0; }
+.events.app-card { flex-direction: column; align-items: stretch; gap: 0; cursor: pointer; }
+.events.app-card .book-sub { font-size: 14px; }
+.events.app-card p { font-size: 15px; line-height: 1.6; }
+.events .book-head img { width: 40px; height: 40px; border-radius: 9px; }

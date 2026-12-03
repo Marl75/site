@@ -4,7 +4,7 @@
 const LINKEDIN_URL = 'https://www.linkedin.com/in/marlene-menoire/';
 const COLLECTION_URL = 'https://marl75.github.io/mes-livres/';
 // Adresse de chaque appli (data-app-id sur les liens ; Ma Collection par défaut)
-const APP_URLS = { collection: COLLECTION_URL, routine: 'https://marl75.github.io/fitness-coach/', tripbook: 'https://marl75.github.io/trip-book/' };
+const APP_URLS = { collection: COLLECTION_URL, routine: 'https://marl75.github.io/fitness-coach/', tripbook: 'https://marl75.github.io/trip-book/', events: 'https://marl75.github.io/tech-events-SG/' };
 // Mesure d'audience GoatCounter (sans cookie) : https://marlenemenoire.goatcounter.com
 // Pour ne pas compter ses propres visites : ouvrir le site avec #toggle-goatcounter à la fin de l'adresse
 const GOATCOUNTER_CODE = 'marlenemenoire';
@@ -43,6 +43,9 @@ const TEXTS = {
     signup: 'Créer un compte',
     login: 'Se connecter',
     tripsDesc: "Préparation et accès rapide aux informations de son voyage",
+    eventsSub: "Suivi des événements tech à Singapour",
+    eventsCardDesc: "IA, produit, startups, climat, carrière : les événements tech et networking de Singapour réunis dans un seul agenda. Filtre, enregistre ceux qui te plaisent et retrouve le prix et les dates limites. Mis à jour chaque semaine, sans compte.",
+    openApp: "Ouvrir l’appli",
     tripName: "Carnet de voyage",
     tripPageTitle: "Carnet de voyage · Marlène Ménoire",
     tripCardDesc: "Vols, hôtels, trajets et lieux à voir : tout le voyage au même endroit, jour par jour et sur la carte, à préparer avec ceux qui partent avec toi.",
@@ -253,6 +256,9 @@ const TEXTS = {
     signup: 'Create an account',
     login: 'Log in',
     tripsDesc: "Trip planning and quick access to your trip details",
+    eventsSub: "Tech events in Singapore",
+    eventsCardDesc: "AI, product, startups, climate, careers: Singapore’s tech and networking events in one calendar. Filter, save the ones you like, and see prices and deadlines. Updated every week, no account needed.",
+    openApp: "Open the app",
     tripName: "Travel Book",
     tripPageTitle: "Travel Book · Marlène Ménoire",
     tripCardDesc: "Flights, hotels, transfers and places to see: the whole trip in one place, day by day and on the map, planned with the people coming along.",
@@ -592,8 +598,8 @@ if (GOATCOUNTER_CODE) {
   document.head.appendChild(gc);
 }
 // Clics vers les applis, comptés comme événements (affichés dans l'onglet Site de la page admin) :
-// clic-demo… pour Ma Collection, routine-clic-demo… pour Routine, tripbook-clic-demo… pour Carnet de voyage
-const CLICK_EVENTS = { signup: 'clic-creer-compte', login: 'clic-connexion', demo: 'clic-demo' };
+// clic-demo… pour Ma Collection, routine-clic-demo… pour Routine, tripbook-clic-demo… pour Carnet de voyage, events-clic-ouvrir pour Tech Events SG
+const CLICK_EVENTS = { signup: 'clic-creer-compte', login: 'clic-connexion', demo: 'clic-demo', open: 'clic-ouvrir' };
 document.querySelectorAll('[data-app]').forEach(a => a.addEventListener('click', () => {
   const name = CLICK_EVENTS[a.dataset.app] && (a.dataset.appId ? `${a.dataset.appId}-` : '') + CLICK_EVENTS[a.dataset.app];
   if (name && window.goatcounter.count) window.goatcounter.count({ path: name, title: a.textContent.trim(), event: true });
