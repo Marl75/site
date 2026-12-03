@@ -45,10 +45,10 @@ const META = {
   },
   'trip-book': {
     type: 'article',
-    fr: { desc: 'Suivre mon voyage : une appli pour préparer un voyage à plusieurs, avec vols, hôtels, trajets et lieux au même endroit.',
-      ogTitle: 'Suivre mon voyage · l’appli de voyage', ogDesc: 'Tout le voyage au même endroit, à préparer et à suivre avec ceux qui partent avec toi.' },
-    en: { desc: 'Follow My Trip: an app to plan a trip together, with flights, hotels, transfers and places in one place.',
-      ogTitle: 'Follow My Trip · the travel app', ogDesc: 'The whole trip in one place, to plan and follow with the people coming along.' },
+    fr: { desc: 'Carnet de voyage : une appli pour préparer un voyage à plusieurs, avec vols, hôtels, trajets et lieux au même endroit.',
+      ogTitle: 'Carnet de voyage · l’appli de voyage', ogDesc: 'Tout le voyage au même endroit, à préparer et à suivre avec ceux qui partent avec toi.' },
+    en: { desc: 'Travel Book: an app to plan a trip together, with flights, hotels, transfers and places in one place.',
+      ogTitle: 'Travel Book · the travel app', ogDesc: 'The whole trip in one place, to plan and follow with the people coming along.' },
     image: lang => `${SITE}/img/tripbook-sejour-${lang}.jpg`,
   },
   about: {

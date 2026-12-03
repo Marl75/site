@@ -146,7 +146,7 @@
       <div class="tabbar">${T.tabs.map((t, i) => `<span data-k="tab${i + 1}"${i ? '' : ' class="on"'}>${t}</span>`).join('')}</div>`,
   };
 
-  // Suivre mon voyage : les vraies captures de l'appli (img/tripbook-*, à refaire quand son design change)
+  // Carnet de voyage : les vraies captures de l'appli (img/tripbook-*, à refaire quand son design change)
   const TRIP_SHOTS = ['voyages', 'sejour', 'lieux', 'carte'];
   SCREENS.tripbook = TRIP_SHOTS.map((k, i) => `<img class="screen shot${i ? ' off-r' : ''}" data-k="s${i + 1}" src="/img/tripbook-${k}-${lang}.jpg" alt="" loading="lazy">`).join('');
 
@@ -282,7 +282,7 @@
     ['row1', 'row2', 'row3'].forEach(k => { a.$(k).classList.add('done'); a.$(k).classList.remove('dim', 'active'); });
   });
 
-  // Suivre mon voyage : on ouvre un voyage, on passe à ses lieux, puis à la carte (doigt placé en % de la capture)
+  // Carnet de voyage : on ouvre un voyage, on passe à ses lieux, puis à la carte (doigt placé en % de la capture)
   const tripbook = root => makePlayer(root, async a => {
     const go = async (from, to, x, y) => {
       await a.tapAt(a.$(`s${from}`), x, y);
