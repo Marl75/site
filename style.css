@@ -257,10 +257,10 @@ h1 em { font-style: italic; }
 
 /* ----- Accueil épuré : cartes à contour coloré sur fond à peine teinté ----- */
 /* Couleur de chaque appli, plus claire en mode sombre pour rester lisible sur fond foncé */
-:root { --c-col: #0d7a57; --c-rou: #b8283a; --c-trip: #2a4fa0; --tint: 6%; --on-c: #fff; }
-:root[data-theme="dark"] { --c-col: #4fc99b; --c-rou: #ef4b4b; --c-trip: #86a1ff; --tint: 9%; --on-c: #0f0e13; }
+:root { --c-col: #8a6a1f; --c-rou: #b8283a; --c-trip: #2a4fa0; --tint: 6%; --on-c: #fff; }
+:root[data-theme="dark"] { --c-col: #c9a961; --c-rou: #ff8a7a; --c-trip: #86a1ff; --tint: 9%; --on-c: #0f0e13; }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) { --c-col: #4fc99b; --c-rou: #ef4b4b; --c-trip: #86a1ff; --tint: 9%; --on-c: #0f0e13; }
+  :root:not([data-theme="light"]) { --c-col: #c9a961; --c-rou: #ff8a7a; --c-trip: #86a1ff; --tint: 9%; --on-c: #0f0e13; }
 }
 .pile { gap: 6px; }
 .pile .book {
@@ -860,9 +860,9 @@ h1.long > span, .side h2 > span { color: var(--muted); }
 .photo-credits a { color: inherit; }
 
 /* Tech Events SG */
-:root { --c-ev: #8a5a12; }
-:root[data-theme="dark"] { --c-ev: #e0b04f; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --c-ev: #e0b04f; } }
+:root { --c-ev: #176b48; }
+:root[data-theme="dark"] { --c-ev: #4fb883; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --c-ev: #4fb883; } }
 .pile .events { --c: var(--c-ev); margin-left: 0; margin-right: 0; }
 .events.app-card { flex-direction: column; align-items: stretch; gap: 0; cursor: pointer; }
 .events.app-card .book-sub { font-size: 14px; }
