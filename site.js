@@ -13,8 +13,8 @@ const TEXTS = {
   fr: {
     pageTitle: 'Marlène Ménoire · Product leader',
     kicker: 'Bonjour, je suis Marlène',
-    title1: "L'IA accélère les développements",
-    title2: 'Mon métier\u00a0: choisir quoi construire',
+    title1: "L'IA peut presque tout construire",
+    title2: 'Mon métier\u00a0: trouver ce dont les gens ont vraiment besoin',
     bio: "Product leader avec 8 ans d’expérience sur des produits data qui simplifient la gestion et l’aménagement des villes et des territoires. Aujourd'hui, je mets aussi en place des systèmes d'IA qui laissent aux équipes produit le temps des vraies décisions.",
     pathMore: 'Voir tout mon parcours',
     bio2: "Basée à Singapour, avec plaisir pour un café si vous êtes dans la région.",
@@ -193,8 +193,8 @@ const TEXTS = {
   en: {
     pageTitle: 'Marlène Ménoire · Product leader',
     kicker: "Hi, I'm Marlène",
-    title1: 'AI speeds up development',
-    title2: 'My job: deciding what to build',
+    title1: 'AI can build almost anything',
+    title2: 'My job: finding what people really need',
     bio: 'Product leader with 8 years of experience in data products that make cities and regions easier to manage and plan. Today I also set up AI systems that give product teams time for the decisions that matter.',
     pathMore: 'See my full path',
     bio2: "Based in Singapore, happy to grab a coffee if you're in the area.",

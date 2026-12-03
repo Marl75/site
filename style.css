@@ -692,7 +692,7 @@ h1.long { font-size: clamp(38px, 5vw, 60px); }
 .about-link .arrow { transition: transform .2s; }
 .about-link:hover .arrow { transform: translateX(3px); }
 .about-link:not(:has(img)) { padding-left: 20px; }
-/* Titre : « Mon métier : choisir quoi construire » sur sa propre ligne */
+/* Titre : « Mon métier : … » sur sa propre ligne */
 h1.long em { display: block; }
 
 /* « Voir tout mon parcours » : sous le fil, aligné sur le texte des étapes */
