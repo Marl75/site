@@ -296,7 +296,7 @@
     await go(2, 3, 0.63, 0.944);
     a.mark(3);
     await a.wait(2400);
-    await go(3, 4, 0.888, 0.41);
+    await go(3, 4, 0.888, 0.447);
     await a.wait(3400);
   }, a => {
     TRIP_SHOTS.forEach((k, i) => { const s = a.$(`s${i + 1}`); s.classList.remove('off-l'); s.classList.toggle('off-r', i > 0); });
