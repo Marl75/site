@@ -13,7 +13,7 @@
   color-scheme: light;
   /* Palette « Profonde » : couleurs franches mais foncées, texte blanc lisible partout (4,5:1 et plus) */
   --green: #0d7a57;   /* émeraude : Ma Collection */
-  --routine: #b8283a; /* rouge : Routine */
+  --routine: #a4601f; /* caramel : Routine */
   --blue: #2a4fa0;    /* bleu nuit : Carnet de voyage */
   --red: #a8284a;     /* framboise : Qui suis-je ? */
   --focus: #1f5fd1;   /* contour du clavier, distinct du bleu nuit pour rester visible */
@@ -212,8 +212,8 @@ h1 em { font-style: italic; }
 .voyages .book-sub { color: #dbe6fb; }
 .voyages .badge { background: rgba(255, 255, 255, 0.2); }
 .routine { margin-left: 22px; background: var(--routine); color: #fff; }
-.routine .book-sub { color: #fbe3e5; }
-/* Carte Routine : même gabarit que Ma Collection, en rouge */
+.routine .book-sub { color: #fbeee0; }
+/* Carte Routine : même gabarit que Ma Collection, en caramel */
 .routine.app-card { padding: 22px 26px; flex-direction: column; align-items: stretch; gap: 14px; }
 .app-card .book-head { display: flex; flex-direction: row; align-items: center; gap: 14px; flex-wrap: wrap; }
 .app-card .book-head > div { flex: 1; min-width: 160px; display: flex; flex-direction: column; }
@@ -234,7 +234,7 @@ h1 em { font-style: italic; }
 .app-card .actions:has(> :nth-child(3)) .btn { padding: 0 10px; white-space: nowrap; }
 .detail-link { align-self: flex-start; font-size: 14px; font-weight: 600; color: inherit; text-decoration: underline; text-underline-offset: 4px; }
 .detail-link:hover { text-decoration-thickness: 2px; }
-.routine.app-card .btn.white { background: #fff; color: #8f1d2c; }
+.routine.app-card .btn.white { background: #fff; color: #7a4514; }
 .routine.app-card .btn.dark { background: rgba(0, 0, 0, 0.22); color: #fff; }
 .shelf { height: 14px; margin-top: 4px; border-radius: 4px; background: var(--shelf); }
 
@@ -257,10 +257,10 @@ h1 em { font-style: italic; }
 
 /* ----- Accueil épuré : cartes à contour coloré sur fond à peine teinté ----- */
 /* Couleur de chaque appli, plus claire en mode sombre pour rester lisible sur fond foncé */
-:root { --c-col: #8a6a1f; --c-rou: #b8283a; --c-trip: #2a4fa0; --tint: 6%; --on-c: #fff; }
-:root[data-theme="dark"] { --c-col: #c9a961; --c-rou: #ff8a7a; --c-trip: #86a1ff; --tint: 9%; --on-c: #0f0e13; }
+:root { --c-col: #8a6a1f; --c-rou: #a4601f; --c-trip: #2a4fa0; --tint: 6%; --on-c: #fff; }
+:root[data-theme="dark"] { --c-col: #c9a961; --c-rou: #e0914a; --c-trip: #86a1ff; --tint: 9%; --on-c: #0f0e13; }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) { --c-col: #c9a961; --c-rou: #ff8a7a; --c-trip: #86a1ff; --tint: 9%; --on-c: #0f0e13; }
+  :root:not([data-theme="light"]) { --c-col: #c9a961; --c-rou: #e0914a; --c-trip: #86a1ff; --tint: 9%; --on-c: #0f0e13; }
 }
 .pile { gap: 6px; }
 .pile .book {
@@ -340,7 +340,7 @@ h1 em { font-style: italic; }
 .btn.plain { padding: 0 10px; font-weight: 600; }
 .btn svg { margin-right: 8px; flex-shrink: 0; }
 
-/* Page Routine : même gabarit, en rouge comme sa carte sur l'accueil */
+/* Page Routine : même gabarit, en caramel comme sa carte sur l'accueil */
 .routine-hero { background: var(--routine); color: #fff; }
 .routine-hero .detail-tagline { color: #fff1f2; }
 .btn.light { background: #fff; color: #0a5c41; }
@@ -844,7 +844,7 @@ h1.long > span, .side h2 > span { color: var(--muted); }
 .app-page .story-text { font-family: 'DM Sans', -apple-system, sans-serif; font-size: 17px; line-height: 1.7; color: var(--text); }
 @media (max-width: 600px) { .app-page .story-text { font-size: 16px; } }
 
-/* En-tête des pages d'appli : un voile de la couleur de l'appli, assorti à la tranche (vert pour Ma Collection, rouge pour Routine) */
+/* En-tête des pages d'appli : un voile de la couleur de l'appli, assorti à la tranche (vert pour Ma Collection, caramel pour Routine) */
 .app-page .detail-hero, .app-page .routine-hero { background: color-mix(in srgb, var(--c) 6%, var(--bg)); }
 :root[data-theme="dark"] .app-page .detail-hero, :root[data-theme="dark"] .app-page .routine-hero { background: color-mix(in srgb, var(--c) 7%, #161616); }
 @media (prefers-color-scheme: dark) {
