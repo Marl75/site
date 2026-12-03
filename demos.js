@@ -146,6 +146,10 @@
       <div class="tabbar">${T.tabs.map((t, i) => `<span data-k="tab${i + 1}"${i ? '' : ' class="on"'}>${t}</span>`).join('')}</div>`,
   };
 
+  // Trip Book : les vraies captures de l'appli (img/tripbook-*, à refaire quand son design change)
+  const TRIP_SHOTS = ['voyages', 'sejour', 'lieux', 'carte'];
+  SCREENS.tripbook = TRIP_SHOTS.map((k, i) => `<img class="screen shot${i ? ' off-r' : ''}" data-k="s${i + 1}" src="/img/tripbook-${k}-${lang}.jpg" alt="" loading="lazy">`).join('');
+
   // ----- Petit moteur : un doigt qui se déplace et touche, des étapes qu'on peut interrompre -----
   function makePlayer(root, script, reset, still) {
     root.insertAdjacentHTML('beforeend', '<span class="finger" data-k="finger"></span>');
@@ -170,9 +174,13 @@
         finger.classList.remove('down'); if (cls) setTimeout(() => el.classList.remove(cls), 200);
         await wait(150);
       };
+      const tapAt = async (el, x, y) => {
+        await moveTo(el, x, y);
+        finger.classList.add('down'); await wait(170); finger.classList.remove('down'); await wait(150);
+      };
       const away = () => { finger.style.left = '78%'; finger.style.top = '112%'; return wait(400); };
       const each = async (list, ms, fn) => { for (const x of list) { fn(x); await wait(ms); } };
-      return { $, root, wait, moveTo, tap, away, each, mark };
+      return { $, root, wait, moveTo, tap, tapAt, away, each, mark };
     }
     return {
       start() {
@@ -274,6 +282,26 @@
     ['row1', 'row2', 'row3'].forEach(k => { a.$(k).classList.add('done'); a.$(k).classList.remove('dim', 'active'); });
   });
 
+  // Trip Book : on ouvre un voyage, on passe à ses lieux, puis à la carte (doigt placé en % de la capture)
+  const tripbook = root => makePlayer(root, async a => {
+    const go = async (from, to, x, y) => {
+      await a.tapAt(a.$(`s${from}`), x, y);
+      a.$(`s${from}`).classList.add('off-l'); a.$(`s${to}`).classList.remove('off-r'); a.away();
+    };
+    a.mark(1);
+    await a.wait(2000);
+    await go(1, 2, 0.5, 0.4);
+    a.mark(2);
+    await a.wait(3000);
+    await go(2, 3, 0.63, 0.944);
+    a.mark(3);
+    await a.wait(2400);
+    await go(3, 4, 0.888, 0.41);
+    await a.wait(3400);
+  }, a => {
+    TRIP_SHOTS.forEach((k, i) => { const s = a.$(`s${i + 1}`); s.classList.remove('off-l'); s.classList.toggle('off-r', i > 0); });
+  }, a => { a.$('s1').classList.add('off-l'); a.$('s2').classList.remove('off-r'); });
+
   // ----- Ma Collection sur ordinateur : la même bibliothèque, qui se met à jour quand le téléphone ajoute et note un livre -----
   // Écran passif : il suit les étapes du téléphone voisin (événements « demo-step » de la section .motion)
   const DESKTOP = `
@@ -313,7 +341,7 @@
   });
 
   // ----- Branchement : on joue la démo de la carte ouverte seulement, et seulement quand elle est visible -----
-  const MAKERS = { collection, routine };
+  const MAKERS = { collection, routine, tripbook };
   const players = [];
   document.querySelectorAll('[data-demo]').forEach(slot => {
     const app = slot.dataset.demo;

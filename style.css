@@ -13,7 +13,7 @@
   color-scheme: light;
   /* Palette « Profonde » : couleurs franches mais foncées, texte blanc lisible partout (4,5:1 et plus) */
   --green: #0d7a57;   /* émeraude : Ma Collection */
-  --blue: #2a4fa0;    /* bleu nuit : Mes Voyages */
+  --blue: #2a4fa0;    /* bleu nuit : Trip Book */
   --orange: #c2570b;  /* orange brûlé : Routine */
   --routine: var(--orange);
   --red: #a8284a;     /* framboise : Qui suis-je ? */
@@ -241,7 +241,7 @@ h1 em { font-style: italic; }
 
 /* Accueil : cartes d'appli en accordéon, une seule ouverte (Ma Collection au départ).
    Ordinateur : elle s'ouvre au survol ; téléphone : au toucher (voir site.js). */
-.collection.app-card, .routine.app-card { gap: 0; padding: 12px 26px; cursor: pointer; transition: padding 0.35s ease; }
+.collection.app-card, .routine.app-card, .voyages.app-card { gap: 0; padding: 12px 26px; cursor: pointer; transition: padding 0.35s ease; }
 .app-card.open { padding: 22px 26px; cursor: auto; }
 .app-card h2 { font-size: 26px; transition: font-size 0.35s ease; }
 .app-card.open h2 { font-size: 34px; }
@@ -851,3 +851,11 @@ h1.long > span, .side h2 > span { color: var(--muted); }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) .app-page .detail-hero, :root:not([data-theme="light"]) .app-page .routine-hero { background: color-mix(in srgb, var(--c) 7%, #161616); }
 }
+
+/* Trip Book : carte d'accueil comme les deux autres, téléphone fait de captures, crédits des photos */
+.voyages.app-card { flex-direction: column; align-items: stretch; }
+.voyages.app-card .book-sub { font-size: 14px; }
+.voyages.app-card p { font-size: 15px; line-height: 1.6; }
+.scr img.shot { width: 100%; height: 100%; padding: 0; object-fit: cover; object-position: top; background: #fff; }
+.photo-credits { margin-top: 24px; font-size: 13px; line-height: 1.6; color: var(--muted); }
+.photo-credits a { color: inherit; }

@@ -43,6 +43,14 @@ const META = {
       ogTitle: 'Routine · the story of the app', ogDesc: 'Your workouts logged in one tap, the muscles you worked this week and your progress, on your phone.' },
     image: lang => `${SITE}/img/routine-suivi-${lang}.jpg`,
   },
+  'trip-book': {
+    type: 'article',
+    fr: { desc: 'Trip Book : une appli pour préparer un voyage à plusieurs, avec vols, hôtels, trajets et lieux au même endroit.',
+      ogTitle: 'Trip Book · l’appli de voyage', ogDesc: 'Tout le voyage au même endroit, à préparer et à suivre avec ceux qui partent avec toi.' },
+    en: { desc: 'Trip Book: an app to plan a trip together, with flights, hotels, transfers and places in one place.',
+      ogTitle: 'Trip Book · the travel app', ogDesc: 'The whole trip in one place, to plan and follow with the people coming along.' },
+    image: lang => `${SITE}/img/tripbook-sejour-${lang}.jpg`,
+  },
   about: {
     type: 'profile',
     fr: { desc: 'Le parcours de Marlène Ménoire, ingénieure transport (ENTPE) devenue product leader chez Mytraffic et Stonal. Huit ans de produits data pour la ville.',

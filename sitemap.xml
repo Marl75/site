@@ -50,4 +50,14 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://marlenemenoire.com/routine.html"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://marlenemenoire.com/fr/routine.html"/>
   </url>
+  <url>
+    <loc>https://marlenemenoire.com/trip-book.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marlenemenoire.com/trip-book.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://marlenemenoire.com/fr/trip-book.html"/>
+  </url>
+  <url>
+    <loc>https://marlenemenoire.com/fr/trip-book.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://marlenemenoire.com/trip-book.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://marlenemenoire.com/fr/trip-book.html"/>
+  </url>
 </urlset>

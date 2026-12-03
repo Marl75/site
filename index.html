@@ -30,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@400;500;600&family=Fraunces:opsz,wght@9..144,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=31">
+<link rel="stylesheet" href="style.css?v=32">
 </head>
 <body>
 <div class="page">
@@ -174,10 +174,29 @@
         </div></div>
       </article>
 
-      <div class="book voyages">
-        <div><span class="book-title" data-i18n="tripsName">My Trips</span><span class="book-sub" data-i18n="tripsDesc">Map, timeline and travel stats</span></div>
-        <span class="badge" data-i18n="soon">Coming soon</span>
-      </div>
+      <article class="book voyages app-card">
+        <div class="book-head">
+          <svg width="44" height="44" viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="112" fill="#fff"/><g stroke-linejoin="round" stroke-width="20"><path d="M92 210l104 40v178L92 388z" fill="#0A6C8C" stroke="#0A6C8C"/><path d="M196 250l120-40v178l-120 40z" fill="#16CDB8" stroke="#16CDB8"/><path d="M316 210l104 40v178l-104-40z" fill="#FFC21A" stroke="#FFC21A"/></g><path d="M256 342c-62-72-104-118-104-172a104 104 0 0 1 208 0c0 54-42 100-104 172z" fill="#FF4A36" stroke="#fff" stroke-width="20" stroke-linejoin="round"/><circle cx="256" cy="170" r="40" fill="#fff"/></svg>
+          <div>
+            <h2><a class="title-link" href="trip-book.html">Trip Book</a></h2>
+            <span class="book-sub" data-i18n="tripsDesc">Trips to plan and share</span>
+          </div>
+        </div>
+        <div class="book-more"><div class="book-more-in">
+            <div class="more-grid">
+            <div class="desc">
+            <p data-i18n="tripCardDesc">Flights, hotels, transfers and places to see: the whole trip in one place, day by day and on the map, planned with the people coming along.</p>
+            <a class="detail-link" href="trip-book.html" data-i18n="discoverApp">Discover the app →</a>
+            </div>
+            <div class="demo" data-demo="tripbook" aria-hidden="true"></div>
+            <div class="actions">
+              <a class="btn white" data-app="demo" data-app-id="tripbook" href="https://marl75.github.io/trip-book/?demo&amp;lang=en" data-i18n="demoShort">See the demo</a>
+              <a class="btn dark" data-app="signup" data-app-id="tripbook" href="https://marl75.github.io/trip-book/?signup&amp;lang=en" data-i18n="signup">Create an account</a>
+              <a class="btn link" data-app="login" data-app-id="tripbook" href="https://marl75.github.io/trip-book/?lang=en" data-i18n="login">Log in</a>
+            </div>
+            </div>
+        </div></div>
+      </article>
 
 
       <div class="shelf" aria-hidden="true"></div>
@@ -190,7 +209,7 @@
     <a class="privacy" href="mentions.html" data-i18n="legalLink">Legal notice and privacy</a>
   </footer>
 </div>
-<script src="site.js?v=35"></script>
-<script src="demos.js?v=4"></script>
+<script src="site.js?v=36"></script>
+<script src="demos.js?v=5"></script>
 </body>
 </html>
