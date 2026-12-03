@@ -12,10 +12,10 @@
   --on-ink: #fff;
   color-scheme: light;
   /* Palette « Profonde » : couleurs franches mais foncées, texte blanc lisible partout (4,5:1 et plus) */
-  --green: #0d7a57;   /* émeraude : Ma Collection */
+  --green: #0d7a57;   /* émeraude : Routine */
+  --collection: #b8283a; /* rouge : Ma Collection */
   --blue: #2a4fa0;    /* bleu nuit : Carnet de voyage */
-  --orange: #c2570b;  /* orange brûlé : Routine */
-  --routine: var(--orange);
+  --routine: var(--green);
   --red: #a8284a;     /* framboise : Qui suis-je ? */
   --focus: #1f5fd1;   /* contour du clavier, distinct du bleu nuit pour rester visible */
   /* Parcours : une seule teinte dorée, celle de l'étagère des applis (plus foncée en clair pour rester lisible) */
@@ -182,7 +182,7 @@ h1 em { font-style: italic; }
   margin-left: 10px;
   padding: 22px 26px;
   border-radius: 10px 10px 4px 4px;
-  background: var(--green);
+  background: var(--collection);
   color: #fff;
   flex-direction: column;
   align-items: stretch;
@@ -191,8 +191,8 @@ h1 em { font-style: italic; }
 .collection .book-head { display: flex; flex-direction: row; align-items: center; gap: 14px; flex-wrap: wrap; }
 .collection .book-head > div { flex: 1; min-width: 160px; display: flex; flex-direction: column; }
 .collection h2 { font-family: 'DM Serif Display', Georgia, serif; font-size: 34px; font-weight: 400; line-height: 1.1; }
-.collection .book-sub { font-size: 14px; color: #dff4ec; }
-.collection p { font-size: 15px; line-height: 1.6; color: #f0faf6; }
+.collection .book-sub { font-size: 14px; color: #fbe3e5; }
+.collection p { font-size: 15px; line-height: 1.6; color: #fff1f2; }
 .collection .actions { display: flex; flex-direction: row; gap: 8px; flex-wrap: wrap; }
 .btn {
   display: inline-flex;
@@ -213,14 +213,14 @@ h1 em { font-style: italic; }
 .voyages .book-sub { color: #dbe6fb; }
 .voyages .badge { background: rgba(255, 255, 255, 0.2); }
 .routine { margin-left: 22px; background: var(--routine); color: #fff; }
-.routine .book-sub { color: #fde4d3; }
-/* Carte Routine : même gabarit que Ma Collection, en orange avec du texte foncé */
+.routine .book-sub { color: #dff4ec; }
+/* Carte Routine : même gabarit que Ma Collection, en vert */
 .routine.app-card { padding: 22px 26px; flex-direction: column; align-items: stretch; gap: 14px; }
 .app-card .book-head { display: flex; flex-direction: row; align-items: center; gap: 14px; flex-wrap: wrap; }
 .app-card .book-head > div { flex: 1; min-width: 160px; display: flex; flex-direction: column; }
 .app-card h2 { font-family: 'DM Serif Display', Georgia, serif; font-size: 34px; font-weight: 400; line-height: 1.1; }
 .routine.app-card .book-sub { font-size: 14px; }
-.routine.app-card p { font-size: 15px; line-height: 1.6; color: #fff4ec; }
+.routine.app-card p { font-size: 15px; line-height: 1.6; color: #f0faf6; }
 .app-card .actions { display: flex; flex-direction: row; gap: 8px; flex-wrap: wrap; }
 .app-card .actions .btn { flex: 1 1 auto; justify-content: center; padding: 0 14px; }
 /* Option D : lien vers la page de l'appli sous la description, puis une ligne d'actions.
@@ -235,7 +235,7 @@ h1 em { font-style: italic; }
 .app-card .actions:has(> :nth-child(3)) .btn { padding: 0 10px; white-space: nowrap; }
 .detail-link { align-self: flex-start; font-size: 14px; font-weight: 600; color: inherit; text-decoration: underline; text-underline-offset: 4px; }
 .detail-link:hover { text-decoration-thickness: 2px; }
-.routine.app-card .btn.white { background: #fff; color: #8a3c00; }
+.routine.app-card .btn.white { background: #fff; color: #0a5c41; }
 .routine.app-card .btn.dark { background: rgba(0, 0, 0, 0.22); color: #fff; }
 .shelf { height: 14px; margin-top: 4px; border-radius: 4px; background: var(--shelf); }
 
@@ -258,10 +258,10 @@ h1 em { font-style: italic; }
 
 /* ----- Accueil épuré : cartes à contour coloré sur fond à peine teinté ----- */
 /* Couleur de chaque appli, plus claire en mode sombre pour rester lisible sur fond foncé */
-:root { --c-col: #0d7a57; --c-rou: #c2570b; --c-trip: #2a4fa0; --tint: 6%; --on-c: #fff; }
-:root[data-theme="dark"] { --c-col: #4fc99b; --c-rou: #f08c4e; --c-trip: #86a1ff; --tint: 9%; --on-c: #0f0e13; }
+:root { --c-col: #b8283a; --c-rou: #0d7a57; --c-trip: #2a4fa0; --tint: 6%; --on-c: #fff; }
+:root[data-theme="dark"] { --c-col: #ef4b4b; --c-rou: #4fc99b; --c-trip: #86a1ff; --tint: 9%; --on-c: #0f0e13; }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) { --c-col: #4fc99b; --c-rou: #f08c4e; --c-trip: #86a1ff; --tint: 9%; --on-c: #0f0e13; }
+  :root:not([data-theme="light"]) { --c-col: #ef4b4b; --c-rou: #4fc99b; --c-trip: #86a1ff; --tint: 9%; --on-c: #0f0e13; }
 }
 .pile { gap: 6px; }
 .pile .book {
@@ -322,7 +322,7 @@ h1 em { font-style: italic; }
 .back { font-weight: 600; text-decoration: none; color: var(--muted); padding: 8px 0; }
 .back:hover { color: var(--ink); }
 .detail-hero {
-  background: var(--green);
+  background: var(--c, var(--green));
   color: #fff;
   border-radius: 18px;
   padding: 48px 40px;
@@ -333,7 +333,7 @@ h1 em { font-style: italic; }
   box-shadow: inset -18px 0 0 rgba(255, 255, 255, 0.18);
 }
 .detail-hero h1 { font-size: clamp(48px, 8vw, 84px); }
-.detail-tagline { font-size: 20px; line-height: 1.5; max-width: 620px; color: #f0faf6; }
+.detail-tagline { font-size: 20px; line-height: 1.5; max-width: 620px; color: #fff1f2; }
 .foot a.privacy { color: inherit; }
 .detail-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px; }
 .btn.green { background: #fff; color: #0a5c41; }
@@ -341,10 +341,10 @@ h1 em { font-style: italic; }
 .btn.plain { padding: 0 10px; font-weight: 600; }
 .btn svg { margin-right: 8px; flex-shrink: 0; }
 
-/* Page Routine : même gabarit, en orange comme sa carte sur l'accueil */
+/* Page Routine : même gabarit, en vert comme sa carte sur l'accueil */
 .routine-hero { background: var(--routine); color: #fff; }
-.routine-hero .detail-tagline { color: #fff4ec; }
-.btn.light { background: #fff; color: #8a3c00; }
+.routine-hero .detail-tagline { color: #f0faf6; }
+.btn.light { background: #fff; color: #0a5c41; }
 .routine-story .story-block { border-left-color: var(--routine); }
 .routine-story .story-block + .story-block { border-left-color: var(--blue); }
 .detail-cta.routine-cta .btn.green { background: var(--routine); color: #fff; }
@@ -366,7 +366,7 @@ h1 em { font-style: italic; }
 .btn.plain:hover { text-decoration: underline; }
 
 .story { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 40px; }
-.story-block { display: flex; flex-direction: column; gap: 14px; padding-left: 20px; border-left: 4px solid var(--green); }
+.story-block { display: flex; flex-direction: column; gap: 14px; padding-left: 20px; border-left: 4px solid var(--c, var(--green)); }
 .story-block + .story-block { border-left-color: var(--blue); }
 .story-text { font-family: 'DM Serif Display', Georgia, serif; font-size: 23px; line-height: 1.45; color: var(--ink); }
 
@@ -381,7 +381,7 @@ h1 em { font-style: italic; }
 
 .detail-cta { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
 .detail-cta p { font-size: 17px; color: var(--text); }
-.detail-cta .btn.green { background: var(--green); color: #fff; }
+.detail-cta .btn.green { background: var(--c, var(--green)); color: #fff; }
 .detail-cta .btn.outline { color: var(--ink); }
 
 a:focus-visible, button:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
@@ -845,7 +845,7 @@ h1.long > span, .side h2 > span { color: var(--muted); }
 .app-page .story-text { font-family: 'DM Sans', -apple-system, sans-serif; font-size: 17px; line-height: 1.7; color: var(--text); }
 @media (max-width: 600px) { .app-page .story-text { font-size: 16px; } }
 
-/* En-tête des pages d'appli : un voile de la couleur de l'appli, assorti à la tranche (vert pour Ma Collection, orange pour Routine) */
+/* En-tête des pages d'appli : un voile de la couleur de l'appli, assorti à la tranche (rouge pour Ma Collection, vert pour Routine) */
 .app-page .detail-hero, .app-page .routine-hero { background: color-mix(in srgb, var(--c) 6%, var(--bg)); }
 :root[data-theme="dark"] .app-page .detail-hero, :root[data-theme="dark"] .app-page .routine-hero { background: color-mix(in srgb, var(--c) 7%, #161616); }
 @media (prefers-color-scheme: dark) {
