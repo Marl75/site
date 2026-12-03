@@ -13,7 +13,7 @@
   color-scheme: light;
   /* Palette « Profonde » : couleurs franches mais foncées, texte blanc lisible partout (4,5:1 et plus) */
   --green: #0d7a57;   /* émeraude : Ma Collection */
-  --blue: #2a4fa0;    /* bleu nuit : Trip Book */
+  --blue: #2a4fa0;    /* bleu nuit : Suivre mon voyage */
   --orange: #c2570b;  /* orange brûlé : Routine */
   --routine: var(--orange);
   --red: #a8284a;     /* framboise : Qui suis-je ? */
@@ -852,7 +852,7 @@ h1.long > span, .side h2 > span { color: var(--muted); }
   :root:not([data-theme="light"]) .app-page .detail-hero, :root:not([data-theme="light"]) .app-page .routine-hero { background: color-mix(in srgb, var(--c) 7%, #161616); }
 }
 
-/* Trip Book : carte d'accueil comme les deux autres, téléphone fait de captures, crédits des photos */
+/* Suivre mon voyage : carte d'accueil comme les deux autres, téléphone fait de captures, crédits des photos */
 .voyages.app-card { flex-direction: column; align-items: stretch; }
 .voyages.app-card .book-sub { font-size: 14px; }
 .voyages.app-card p { font-size: 15px; line-height: 1.6; }
