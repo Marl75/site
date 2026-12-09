@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=51">
+<link rel="stylesheet" href="style.css?v=52">
 </head>
 <body>
 <div class="page detail">
@@ -52,6 +52,23 @@
     </div>
   </header>
 
+  <section class="features ai-work" id="ia">
+    <h2 data-i18n="aiWorkTitle">L’IA, au travail</h2>
+    <p class="section-intro" data-i18n="aiIntro"></p>
+    <div class="figs ai-figs">
+      <span data-i18n="aiFig1"></span>
+      <span data-i18n="aiFig2"></span>
+      <span data-i18n="aiFig3"></span>
+    </div>
+    <div class="feature-grid ai-grid">
+      <article><span class="dot"></span><h3 data-i18n="aiw0t"></h3><p data-i18n="aiw0d"></p></article>
+      <article><span class="dot"></span><h3 data-i18n="aiw1t"></h3><p data-i18n="aiw1d"></p><a class="card-link" href="https://docs.stonal.io/guide" target="_blank" rel="noopener"><span data-i18n="guideLink">Voir le guide utilisateur</span><span class="arrow" aria-hidden="true">→</span></a></article>
+      <article><span class="dot"></span><h3 data-i18n="aiw2t"></h3><p data-i18n="aiw2d"></p></article>
+      <article><span class="dot"></span><h3 data-i18n="aiw3t"></h3><p data-i18n="aiw3d"></p></article>
+      <article><span class="dot"></span><h3 data-i18n="ai3t"></h3><p data-i18n="ai3d"></p><a class="card-link" href="./#applis"><span data-i18n="seeApps">Voir mes applis</span><span class="arrow" aria-hidden="true">→</span></a></article>
+    </div>
+  </section>
+
   <!-- Expériences, du plus récent au plus ancien -->
   <section class="timeline" aria-label="Expériences" data-i18n-label="xpLabel">
     <article class="tl-item">
@@ -70,8 +87,8 @@
             <li><b data-i18n="stonalV1">Pilote</b> <span data-i18n="stonalT1">aujourd’hui la vision produit, les objectifs annuels et la roadmap avec le CEO et le board.</span></li>
             <li><b data-i18n="stonalV2">Accompagné</b> <span data-i18n="stonalT2">le passage à l’échelle de l’entreprise avec une plateforme en self-onboarding, qui rend autonomes les clients qui le souhaitent.</span></li>
             <li><b data-i18n="stonalV3">Monté</b> <span data-i18n="stonalT3">l’équipe produit, avec la mise en place d’une vision produit, d’une roadmap et de process de développement agiles.</span></li>
+            <li><b data-i18n="stonalV7">Réorganisé</b> <span data-i18n="stonalT7"></span></li>
             <li><b data-i18n="stonalV4">Rapproché</b> <span data-i18n="stonalT4">le produit de ses utilisateurs, avec des échanges réguliers et de la co-conception.</span></li>
-            <li><b data-i18n="stonalV5">Lancé</b> <span data-i18n="stonalT5">un produit d’IA qui range automatiquement les documents dans les bons dossiers et en extrait les informations clés pour alimenter des dashboards de pilotage.</span></li>
             <li><b data-i18n="stonalV6">Ancré</b> <span data-i18n="stonalT6">les décisions produit dans les données d’usage, avec Amplitude et Metabase.</span></li>
           </ul>
         </div>
@@ -117,17 +134,6 @@
   </section>
 
   <section class="features">
-    <h2 data-i18n="aiWorkTitle">L'IA, au travail</h2>
-    <p class="section-intro" data-i18n="aiIntro"></p>
-    <div class="feature-grid ai-grid">
-      <article><span class="dot"></span><h3 data-i18n="aiw1t"></h3><p data-i18n="aiw1d"></p><a class="card-link" href="https://docs.stonal.io/guide" target="_blank" rel="noopener"><span data-i18n="guideLink">Voir le guide utilisateur</span><span class="arrow" aria-hidden="true">→</span></a></article>
-      <article><span class="dot"></span><h3 data-i18n="aiw2t"></h3><p data-i18n="aiw2d"></p></article>
-      <article><span class="dot"></span><h3 data-i18n="aiw3t"></h3><p data-i18n="aiw3d"></p></article>
-      <article><span class="dot"></span><h3 data-i18n="ai3t"></h3><p data-i18n="ai3d"></p></article>
-    </div>
-  </section>
-
-  <section class="features">
     <h2 data-i18n="eduTitle">Formation et recherche</h2>
     <div class="edu">
       <article class="edu-card school">
@@ -135,7 +141,12 @@
         <h3>ENTPE</h3>
         <p class="edu-sub" data-i18n="schoolSub"></p>
         <p data-i18n="schoolText"></p>
-        <p data-i18n="schoolPrep"></p>
+      </article>
+      <article class="edu-card school prep">
+        <span class="edu-tag" data-i18n="tagSchool">Formation</span>
+        <h3 data-i18n="prepTitle">Classes préparatoires</h3>
+        <p class="edu-sub" data-i18n="prepSub"></p>
+        <p data-i18n="prepText"></p>
       </article>
       <article class="edu-card research">
         <span class="edu-tag" data-i18n="tagResearch">Recherche</span>
@@ -143,11 +154,6 @@
         <p class="edu-sub" data-i18n="paperSub"></p>
         <p data-i18n="paperText"></p>
         <a class="card-link" href="https://doi.org/10.1016/j.trpro.2020.08.192" target="_blank" rel="noopener"><span data-i18n="paperLink">Lire l’article</span><span class="arrow" aria-hidden="true">→</span></a>
-      </article>
-      <article class="edu-card lang">
-        <span class="edu-tag" data-i18n="tagLang">Langues</span>
-        <h3 data-i18n="langTitle">Français et anglais</h3>
-        <p class="edu-sub" data-i18n="langSub"></p>
       </article>
     </div>
   </section>
