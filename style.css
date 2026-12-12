@@ -761,6 +761,9 @@ h1.long > span, .side h2 > span { color: var(--muted); }
 /* LinkedIn : un bouton comme les autres, pas une pilule épaisse */
 .linkedin, .github { min-height: 44px; border-radius: 10px; border: 1px solid color-mix(in srgb, var(--ink) 24%, transparent); font-weight: 500; }
 .hero-links { gap: 12px; }
+/* LinkedIn plein : c'est le contact principal, GitHub reste en contour */
+.linkedin { background: var(--ink); border-color: var(--ink); color: var(--on-ink); }
+.linkedin:hover { opacity: 0.85; }
 
 /* Étagère : des livres sur fond neutre, filet discret, la couleur de l'appli seulement sur la tranche et le point */
 .pile { gap: 8px; }
