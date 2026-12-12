@@ -674,3 +674,6 @@ document.querySelectorAll('[data-app]').forEach(a => a.addEventListener('click',
 document.querySelectorAll('[data-linkedin]').forEach(a => a.addEventListener('click', () => {
   if (window.goatcounter.count) window.goatcounter.count({ path: 'clic-linkedin', title: 'LinkedIn', event: true });
 }));
+document.querySelectorAll('[data-github]').forEach(a => a.addEventListener('click', () => {
+  if (window.goatcounter.count) window.goatcounter.count({ path: 'clic-github', title: 'GitHub', event: true });
+}));

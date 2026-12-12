@@ -137,7 +137,7 @@ h1 {
 }
 h1 em { font-style: italic; }
 .bio { font-size: 18px; line-height: 1.6; color: var(--text); }
-.linkedin {
+.linkedin, .github {
   align-self: flex-start;
   display: inline-flex;
   align-items: center;
@@ -150,7 +150,7 @@ h1 em { font-style: italic; }
   text-decoration: none;
   transition: background 0.15s, color 0.15s;
 }
-.linkedin:hover { background: var(--ink); color: var(--on-ink); }
+.linkedin:hover, .github:hover { background: var(--ink); color: var(--on-ink); }
 /* « Qui suis-je ? » dans la présentation (l'étagère ne porte que les applis), à côté de LinkedIn */
 .hero-links { display: flex; flex-wrap: wrap; gap: 10px; }
 .about-link { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 20px 0 8px; border-radius: 999px; background: var(--red); color: #fff; font-weight: 600; text-decoration: none; transition: filter 0.15s; }
@@ -759,7 +759,7 @@ h1.long > span, .side h2 > span { color: var(--muted); }
 .lang a[aria-current="true"] { font-weight: 600; }
 
 /* LinkedIn : un bouton comme les autres, pas une pilule épaisse */
-.linkedin { min-height: 44px; border-radius: 10px; border: 1px solid color-mix(in srgb, var(--ink) 24%, transparent); font-weight: 500; }
+.linkedin, .github { min-height: 44px; border-radius: 10px; border: 1px solid color-mix(in srgb, var(--ink) 24%, transparent); font-weight: 500; }
 .hero-links { gap: 12px; }
 
 /* Étagère : des livres sur fond neutre, filet discret, la couleur de l'appli seulement sur la tranche et le point */
